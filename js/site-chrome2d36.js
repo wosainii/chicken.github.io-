@@ -1,0 +1,1 @@
+(()=>{const e=document.querySelector(".kg-header");if(!e)return;const c=e.querySelector(".nav-open-state");e.querySelectorAll("a").forEach(e=>e.addEventListener("click",()=>{c.checked=!1})),document.addEventListener("keydown",r=>{"Escape"===r.key&&(c.checked=!1,e.querySelectorAll("details[open]").forEach(e=>{e.open=!1,e.querySelector("summary").focus()}))})})();

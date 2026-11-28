@@ -1,0 +1,1 @@
+(()=>{const t=navigator.userAgent,o=/Macintosh/.test(t)&&navigator.maxTouchPoints>1,s=/iPhone|iPad|iPod/.test(t)||o?"ios":/Android/.test(t)?"android":/Macintosh/.test(t)?"mac":"";s&&document.documentElement.classList.add("piru-os-"+s)})();
